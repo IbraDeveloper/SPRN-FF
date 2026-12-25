@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مختبر سبرن SPRN FF | نظام الرتب الشهري</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+<header>
+    <h1>🧪 مختبر سبرن | SPRN FF</h1>
+    <p>نظام الرتب والتفاعل الشهري لأبطال المختبر</p>
+    <div class="month-badge" id="currentMonthBadge">موسم: ديسمبر 2026 (تُصفّر النقاط نهاية كل شهر)</div>
+</header>
+
+<nav class="tabs">
+    <button data-tab="home" class="active">🏠 الرئيسية</button>
+    <button data-tab="pro" class="pro">⚡ كبير الباحثين</button>
+    <button data-tab="mid" class="mid">🔹 باحث المختبر</button>
+    <button data-tab="beg" class="beg">🧪 المتدرّب</button>
+</nav>
+
+<section id="levelPanel" class="container" hidden></section>
+
+<div class="container" id="home">
+
+    <div class="search-box">
+        <h2>🔍 ابحث عن اسمك لمعرفة رتبتك ودرعك</h2>
+        <div class="search-input-group">
+            <input type="text" id="searchInput" placeholder="اكتب اسم حسابك في يوتيوب هنا..." oninput="searchUser()">
+        </div>
+        <div id="searchResult"></div>
+    </div>
+
+    <h2 class="section-title">🏆 متصدرو الرتب لهذا الشهر</h2>
+    <div class="leaders-grid">
+        
+        <div class="leader-card elite">
+            <h3>
+                <span class="gold-text">👑 نخبة المختبر (120+ نقطة)</span>
+                <span class="gold-sub">دروع خاصة ومكافأة لأول 5 متفاعلين</span>
+            </h3>
+            <div id="eliteList"></div>
+        </div>
+
+        <div class="leader-card pro">
+            <h3>
+                <span class="purple-text">⚡ كبير الباحثين</span>
+                <span class="muted-sub">70 - 119 نقطة</span>
+            </h3>
+            <div id="proLeader"></div>
+        </div>
+
+        <div class="leader-card mid">
+            <h3>
+                <span class="blue-text">🔹 باحث المختبر</span>
+                <span class="muted-sub">30 - 69 نقطة</span>
+            </h3>
+            <div id="midLeader"></div>
+        </div>
+
+        <div class="leader-card beg">
+            <h3>
+                <span class="green-text">🧪 مُتدرّب المختبر</span>
+                <span class="muted-sub">10 - 29 نقطة</span>
+            </h3>
+            <div id="begLeader"></div>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">📜 قوانين المختبر ونظام النقاط</h2>
+    <div class="info-grid">
+        <div class="info-card">
+            <h3>⚖️ قوانين منع الغش</h3>
+            <ul>
+                <li><strong>تعليق واحد لكل فيديو:</strong> مهما كررت التعليق على نفس الفيديو، تُحتسب لك نقاط تعليق واحد فقط.</li>
+                <li><strong>منع التعليقات العشوائية:</strong> النقطة (.) أو الإيموجي فقط أو الحروف العشوائية لا تُحتسب نهائياً.</li>
+                <li><strong>التصفير الشهري:</strong> في نهاية كل شهر تُصفّر جميع النقاط وتبدأ المنافسة من جديد للجميع.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>🎯 كيف تجمع النقاط؟</h3>
+            <ul>
+                <li><strong>تعليق مفيد على الفيديو:</strong> 3 نقاط.</li>
+                <li><strong>التعليق الذهبي (أول 10 أشخاص بتعليق مفيد):</strong> 6 نقاط.</li>
+                <li><strong>الجوائز:</strong> شكر خاص في الفيديو لأول شخص من أول 3 رتب، ولأول 5 في نخبة المختبر (+ جوائز جواهر بعد الشراكة).</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<section class="container hall">
+    <h2 class="section-title">🏛️ سجل الشرف</h2>
+    <div id="hallOfFame" class="hall-grid"></div>
+</section>
+
+<footer>
+    جميع الحقوق محفوظة لقناة SPRN FF - مختبر سبرن لفري فاير بدون موسيقى
+</footer>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>
