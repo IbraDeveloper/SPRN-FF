@@ -87,7 +87,10 @@ def api(endpoint, **params):
             raise CommentsOff
         if "playlistNotFound" in body:  # قناة ما فيها فيديوهات
             return {}
-        sys.exit(f"❌ خطأ من YouTube ({e.code}):\n{body}")
+            
+        print(f"⚠️ تنبيه من YouTube ({e.code}): {body}")
+        return {}
+        
     except OSError:
         sys.exit("❌ ما في اتصال. تأكد من النت أو الـVPN.")
 
