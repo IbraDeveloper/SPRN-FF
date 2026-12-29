@@ -1,5 +1,13 @@
 {
     "current_month": "ديسمبر 2026",
-    "users": {},
+    "users": {
+        "@noor.wasah10": {
+            "points": 6,
+            "videos": [
+                "5P0LvxdcvqQ"
+            ],
+            "channel_id": "UCemL_LYScGGGepmR5-ysA8g"
+        }
+    },
     "hall_of_fame": []
 }
