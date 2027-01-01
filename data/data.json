@@ -1,6 +1,14 @@
 {
     "current_month": "يناير 2027",
-    "users": {},
+    "users": {
+        "@HossinChliha": {
+            "points": 6,
+            "videos": [
+                "MrHA9uJ0Yfs"
+            ],
+            "channel_id": "UCfAwHJVgmNM-NVFQmbmo-CA"
+        }
+    },
     "hall_of_fame": [
         {
             "month": "ديسمبر 2026",
