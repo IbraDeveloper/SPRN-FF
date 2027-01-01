@@ -1,62 +1,13 @@
 {
-    "current_month": "ديسمبر 2026",
-    "users": {
-        "@noor.wasah10": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCemL_LYScGGGepmR5-ysA8g"
-        },
-        "@كليةطبالأسنان-ج2ي": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCXSAsN2nYcNo82WuKQ8y_gA"
-        },
-        "@إبراهيمالوساح": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCWk2VepZlZpYmAWAQ8-g3Gw"
-        },
-        "@خلفالخلف-و1ب": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCvUT95qH1iB-4WeqoytRQDQ"
-        },
-        "@noor10-l1c": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCIBTWwuNDXbK7orjXIFd54w"
-        },
-        "@mohamad_alwasah": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCBW7lyjHNWF-oaWT5wdD61A"
-        },
-        "@IBRAHEM_ALWASAH": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UCjVaBLdGLiMpWhcu-yKLTvw"
-        },
-        "@rabbit-x9z": {
-            "points": 6,
-            "videos": [
-                "5P0LvxdcvqQ"
-            ],
-            "channel_id": "UChKjdmhm7bd6JPln1667veQ"
+    "current_month": "يناير 2027",
+    "users": {},
+    "hall_of_fame": [
+        {
+            "month": "ديسمبر 2026",
+            "elites": [],
+            "pro_winner": "لا يوجد",
+            "mid_winner": "لا يوجد",
+            "beg_winner": "لا يوجد"
         }
-    },
-    "hall_of_fame": []
+    ]
 }
